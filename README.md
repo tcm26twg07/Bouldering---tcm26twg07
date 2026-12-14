@@ -52,11 +52,11 @@ Nesta secção serão apresentadas imagens do resultado final do website.
 
 As seguintes tecnologias serão utilizadas no desenvolvimento do projeto:
 
-- **HTML5– Utilizado para estruturar o conteúdo das páginas através de elementos semânticos.
-- **CSS3– Utilizado para definir a apresentação visual, os layouts e a responsividade do website.
-- **JavaScript – Utilizado para implementar funcionalidades interativas e integrar dinamicamente os dados do documento XML nas páginas HTML.
-- **XML – Utilizado para armazenar informação estruturada relativa aos problemas de Bouldering.
-- **XML Schema (XSD)– Utilizado para definir a estrutura e validar o documento XML.
+- HTML5– Utilizado para estruturar o conteúdo das páginas através de elementos semânticos.
+- CSS3– Utilizado para definir a apresentação visual, os layouts e a responsividade do website.
+- JavaScript – Utilizado para implementar funcionalidades interativas e integrar dinamicamente os dados do documento XML nas páginas HTML.
+- XML – Utilizado para armazenar informação estruturada relativa aos problemas de Bouldering.
+- XML Schema (XSD)– Utilizado para definir a estrutura e validar o documento XML.
 
 ---
 
@@ -86,33 +86,24 @@ O relatório do projeto encontra-se organizado nos seguintes capítulos:
 
 **Capítulo 1 – Apresentação do Projeto**
 
-Apresentação do tema, objetivos, enquadramento do projeto, público-alvo e descrição geral da solução desenvolvida.
 
-Consultar Capítulo 1
 
 ### 2. Interface com o Utilizador
 
 **Capítulo 2 – Interface com o Utilizador**
 
-Apresentação dos estudos iniciais da interface, incluindo sketches, wireframes, mapa de navegação (sitemap) e comparação entre a proposta inicial e o resultado final.
 
-Consultar Capítulo 2
 
 ### 3. Produto
 
 **Capítulo 3 – Produto**
 
-Descrição do website, funcionalidades, instruções de instalação e configuração, organização da navegação, validação de formulários, validação HTML e CSS e detalhes técnicos da implementação.
 
-Consultar Capítulo 3
 
 ### 4. Apresentação
 
 **Capítulo 4 – Apresentação**
 
-Apresentação do resultado final do projeto, demonstração das funcionalidades desenvolvidas e principais aspetos do trabalho.
-
-Consultar Capítulo 4
 
 ---
 
