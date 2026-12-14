@@ -30,12 +30,12 @@ O website é desenvolvido com recurso a **HTML5, CSS3, JavaScript e XML**, respe
 O repositório encontra-se organizado da seguinte forma:
 
 - **src/** – Contém os ficheiros relativos ao desenvolvimento do website.
-  - **html/** – Páginas HTML do website.
-  - **css/** – Ficheiros CSS responsáveis pela apresentação e formatação visual.
-  - **js/** – Ficheiros JavaScript responsáveis pelas funcionalidades interativas e integração dos dados XML.
-  - **xml/** – Documento XML com informação sobre os problemas de Bouldering e respetivo Schema (XSD).
-  - **images/** – Imagens e outros recursos visuais utilizados no website.
-- **doc/** – Contém o relatório do projeto, organizado por capítulos.
+  - **html/** – 
+  - **css/** – 
+  - **js/** – 
+  - **xml/** –
+  - **images/** – 
+- **doc/** – 
 - **README.md** – Documento principal de apresentação e descrição do projeto.
 
 ---
@@ -52,11 +52,11 @@ Nesta secção serão apresentadas imagens do resultado final do website.
 
 As seguintes tecnologias serão utilizadas no desenvolvimento do projeto:
 
-- HTML5– Utilizado para estruturar o conteúdo das páginas através de elementos semânticos.
-- CSS3– Utilizado para definir a apresentação visual, os layouts e a responsividade do website.
-- JavaScript – Utilizado para implementar funcionalidades interativas e integrar dinamicamente os dados do documento XML nas páginas HTML.
-- XML – Utilizado para armazenar informação estruturada relativa aos problemas de Bouldering.
-- XML Schema (XSD)– Utilizado para definir a estrutura e validar o documento XML.
+- HTML5 
+- CSS3
+- JavaScript 
+- XML 
+- XML Schema (XSD)
 
 ---
 
