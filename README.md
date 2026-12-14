@@ -1,7 +1,7 @@
 
 # Bouldering – tcm26twg07
 
-Repositório desenvolvido no âmbito da unidade curricular de **Tecnologias Web**, do 1.º semestre da Licenciatura em Tecnologias de Comunicação Multimédia, na Universidade da Maia, no ano letivo 2026/2027.
+Repositór desenvolvido no âmbito da unidade curricular de **Tecnologias Web**, do 1.º semestre da Licenciatura em Tecnologias de Comunicação Multimédia, na Universidade da Maia, no ano letivo 2026/2027.
 
 **Desenvolvido pelo Grupo TCM26TWG07:**
 
